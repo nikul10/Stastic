@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="383" viewBox="0 0 960 383"><title>All twelve orderings with two answers, one ask and one handoff. Each specific order has probability 0.015. The probability of the counts (2, 1, 1) is 0.18.</title><rect width="960" height="383" fill="white"/>
+<rect x="0" y="0" width="960" height="383" rx="10" fill="#F4F9F9"/>
+<text x="33" y="43" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="start">12 possible orders</text>
+<text x="531" y="43" fill="#445E70" font-family="Liberation Sans" font-size="24" font-weight="normal" text-anchor="end">0.015 each</text>
+<text x="786" y="43" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">Same counts</text>
+<line x1="30" y1="62" x2="930" y2="62" stroke="#AED1D0" stroke-width="2"/>
+<rect x="32" y="86" width="154" height="54" rx="8" fill="white" stroke="#AED1D0" stroke-width="2" stroke-dasharray="none"/>
+<text x="61" y="123" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">Q</text>
+<text x="93" y="123" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">H</text>
+<text x="125" y="123" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="157" y="123" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<rect x="205" y="86" width="154" height="54" rx="8" fill="white" stroke="#AED1D0" stroke-width="2" stroke-dasharray="none"/>
+<text x="234" y="123" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">Q</text>
+<text x="266" y="123" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="298" y="123" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">H</text>
+<text x="330" y="123" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<rect x="378" y="86" width="154" height="54" rx="8" fill="white" stroke="#AED1D0" stroke-width="2" stroke-dasharray="none"/>
+<text x="407" y="123" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">Q</text>
+<text x="439" y="123" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="471" y="123" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="503" y="123" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">H</text>
+<rect x="32" y="156" width="154" height="54" rx="8" fill="white" stroke="#AED1D0" stroke-width="2" stroke-dasharray="none"/>
+<text x="61" y="193" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">H</text>
+<text x="93" y="193" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">Q</text>
+<text x="125" y="193" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="157" y="193" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<rect x="205" y="156" width="154" height="54" rx="8" fill="white" stroke="#AED1D0" stroke-width="2" stroke-dasharray="none"/>
+<text x="234" y="193" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="266" y="193" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">Q</text>
+<text x="298" y="193" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">H</text>
+<text x="330" y="193" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<rect x="378" y="156" width="154" height="54" rx="8" fill="white" stroke="#AED1D0" stroke-width="2" stroke-dasharray="none"/>
+<text x="407" y="193" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="439" y="193" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">Q</text>
+<text x="471" y="193" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="503" y="193" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">H</text>
+<rect x="32" y="226" width="154" height="54" rx="8" fill="white" stroke="#AED1D0" stroke-width="2" stroke-dasharray="none"/>
+<text x="61" y="263" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">H</text>
+<text x="93" y="263" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="125" y="263" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">Q</text>
+<text x="157" y="263" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<rect x="205" y="226" width="154" height="54" rx="8" fill="white" stroke="#AED1D0" stroke-width="2" stroke-dasharray="none"/>
+<text x="234" y="263" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="266" y="263" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">H</text>
+<text x="298" y="263" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">Q</text>
+<text x="330" y="263" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<rect x="378" y="226" width="154" height="54" rx="8" fill="white" stroke="#AED1D0" stroke-width="2" stroke-dasharray="none"/>
+<text x="407" y="263" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="439" y="263" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="471" y="263" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">Q</text>
+<text x="503" y="263" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">H</text>
+<rect x="32" y="296" width="154" height="54" rx="8" fill="white" stroke="#AED1D0" stroke-width="2" stroke-dasharray="none"/>
+<text x="61" y="333" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">H</text>
+<text x="93" y="333" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="125" y="333" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="157" y="333" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">Q</text>
+<rect x="205" y="296" width="154" height="54" rx="8" fill="white" stroke="#AED1D0" stroke-width="2" stroke-dasharray="none"/>
+<text x="234" y="333" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="266" y="333" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">H</text>
+<text x="298" y="333" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="330" y="333" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">Q</text>
+<rect x="378" y="296" width="154" height="54" rx="8" fill="white" stroke="#AED1D0" stroke-width="2" stroke-dasharray="none"/>
+<text x="407" y="333" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="439" y="333" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<text x="471" y="333" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">H</text>
+<text x="503" y="333" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">Q</text>
+<line x1="561" y1="86" x2="561" y2="350" stroke="#006C68" stroke-width="3"/>
+<line x1="546" y1="86" x2="561" y2="86" stroke="#006C68" stroke-width="3"/>
+<line x1="546" y1="350" x2="561" y2="350" stroke="#006C68" stroke-width="3"/>
+<line x1="561" y1="218" x2="620" y2="218" stroke="#006C68" stroke-width="3"/>
+<path d="M630 218 l-16 -9 v18 Z" fill="#006C68" stroke="none" stroke-width="2"/>
+<rect x="648" y="86" width="276" height="264" rx="10" fill="#E3F3F0"/>
+<text x="706" y="140" fill="#006C68" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="middle">A</text>
+<text x="706" y="194" fill="#006C68" font-family="Liberation Sans" font-size="35" font-weight="bold" text-anchor="middle">2</text>
+<text x="786" y="140" fill="#132F46" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="middle">Q</text>
+<text x="786" y="194" fill="#132F46" font-family="Liberation Sans" font-size="35" font-weight="bold" text-anchor="middle">1</text>
+<text x="866" y="140" fill="#AD490E" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="middle">H</text>
+<text x="866" y="194" fill="#AD490E" font-family="Liberation Sans" font-size="35" font-weight="bold" text-anchor="middle">1</text>
+<line x1="670" y1="222" x2="902" y2="222" stroke="#AED1D0" stroke-width="2"/>
+<text x="786" y="269" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="normal" text-anchor="middle">12 × 0.015</text>
+<text x="786" y="319" fill="#132F46" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">= 0.18</text>
+</svg>

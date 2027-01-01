@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338"><title>A random draw from 0 up to 1 gives answer for 0 to under 0.5, ask for 0.5 to under 0.8, handoff for 0.8 to under 1. The example draw 0.72 gives Q, ask.</title><rect width="960" height="338" fill="white"/>
+<rect x="0" y="0" width="960" height="338" rx="10" fill="#F4F9F9"/>
+<text x="40" y="46" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="start">One uniform draw from [0, 1)</text>
+<text x="673.6" y="46" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">0.72 gives Q</text>
+<line x1="673.6" y1="59" x2="673.6" y2="89" stroke="#132F46" stroke-width="3"/>
+<path d="M673.6 99 l-9 -16 h18 Z" fill="#132F46" stroke="none" stroke-width="2"/>
+<rect x="40" y="104" width="440.0" height="96" fill="#006C68"/>
+<text x="260.0" y="143" fill="white" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">A · Answer</text>
+<text x="260.0" y="182" fill="white" font-family="Liberation Sans" font-size="24" font-weight="normal" text-anchor="middle">P(A) = 0.5</text>
+<text x="260.0" y="271" fill="#006C68" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">[0, 0.5)</text>
+<rect x="480.0" y="104" width="264.0" height="96" fill="#132F46"/>
+<text x="612.0" y="143" fill="white" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">Q · Ask</text>
+<text x="612.0" y="182" fill="white" font-family="Liberation Sans" font-size="24" font-weight="normal" text-anchor="middle">P(Q) = 0.3</text>
+<text x="612.0" y="271" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">[0.5, 0.8)</text>
+<rect x="744.0" y="104" width="176.0" height="96" fill="#AD490E"/>
+<text x="832.0" y="143" fill="white" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">H · Handoff</text>
+<text x="832.0" y="182" fill="white" font-family="Liberation Sans" font-size="24" font-weight="normal" text-anchor="middle">P(H) = 0.2</text>
+<text x="832.0" y="271" fill="#AD490E" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">[0.8, 1)</text>
+<line x1="40.0" y1="200" x2="40.0" y2="221" stroke="#445E70" stroke-width="2"/>
+<line x1="128.0" y1="200" x2="128.0" y2="211" stroke="#445E70" stroke-width="2"/>
+<line x1="216.0" y1="200" x2="216.0" y2="211" stroke="#445E70" stroke-width="2"/>
+<line x1="304.00000000000006" y1="200" x2="304.00000000000006" y2="211" stroke="#445E70" stroke-width="2"/>
+<line x1="392.0" y1="200" x2="392.0" y2="211" stroke="#445E70" stroke-width="2"/>
+<line x1="480.0" y1="200" x2="480.0" y2="221" stroke="#445E70" stroke-width="2"/>
+<line x1="568.0000000000001" y1="200" x2="568.0000000000001" y2="211" stroke="#445E70" stroke-width="2"/>
+<line x1="656.0000000000001" y1="200" x2="656.0000000000001" y2="211" stroke="#445E70" stroke-width="2"/>
+<line x1="744.0" y1="200" x2="744.0" y2="221" stroke="#445E70" stroke-width="2"/>
+<line x1="832.0" y1="200" x2="832.0" y2="211" stroke="#445E70" stroke-width="2"/>
+<line x1="920.0" y1="200" x2="920.0" y2="221" stroke="#445E70" stroke-width="2"/>
+<text x="480" y="315" fill="#445E70" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="middle">Each interval includes its left endpoint and excludes its right endpoint.</text>
+</svg>
