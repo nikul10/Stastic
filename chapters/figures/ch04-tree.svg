@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="424" viewBox="0 0 960 424"><title>Draw twice without replacement from three red and two blue cards. The ordered paths red-red, red-blue and blue-red each have probability 6/20. Blue-blue has probability 2/20.</title><rect width="960" height="424" fill="white"/>
+<rect x="0" y="0" width="960" height="424" rx="10" fill="#F4F9F9"/>
+<text x="309" y="42" fill="#132F46" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="middle">First card</text>
+<text x="590" y="42" fill="#132F46" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="middle">Second card</text>
+<text x="766" y="42" fill="#132F46" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="middle">Path</text>
+<text x="873" y="42" fill="#132F46" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="middle">Chance</text>
+<line x1="26" y1="60" x2="934" y2="60" stroke="#AED1D0" stroke-width="2"/>
+<line x1="129" y1="238" x2="230" y2="151" stroke="#445E70" stroke-width="3"/>
+<line x1="388" y1="151" x2="511" y2="110" stroke="#445E70" stroke-width="3"/>
+<line x1="669" y1="110" x2="721" y2="110" stroke="#445E70" stroke-width="3"/>
+<rect x="511" y="81" width="158" height="58" rx="10" fill="white" stroke="#A33232" stroke-width="2" stroke-dasharray="none"/>
+<text x="526" y="119" fill="#A33232" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="start">Red</text>
+<text x="652" y="119" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="end">2/4</text>
+<rect x="721" y="81" width="214" height="58" rx="10" fill="#E3F3F0"/>
+<text x="766" y="119" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">RR</text>
+<line x1="809" y1="93" x2="809" y2="127" stroke="#AED1D0" stroke-width="2"/>
+<text x="873" y="119" fill="#006C68" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">6/20</text>
+<line x1="388" y1="151" x2="511" y2="192" stroke="#445E70" stroke-width="3"/>
+<line x1="669" y1="192" x2="721" y2="192" stroke="#445E70" stroke-width="3"/>
+<rect x="511" y="163" width="158" height="58" rx="10" fill="white" stroke="#155A8C" stroke-width="2" stroke-dasharray="none"/>
+<text x="526" y="201" fill="#155A8C" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="start">Blue</text>
+<text x="652" y="201" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="end">2/4</text>
+<rect x="721" y="163" width="214" height="58" rx="10" fill="#E3F3F0"/>
+<text x="766" y="201" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">RB</text>
+<line x1="809" y1="175" x2="809" y2="209" stroke="#AED1D0" stroke-width="2"/>
+<text x="873" y="201" fill="#006C68" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">6/20</text>
+<rect x="230" y="122" width="158" height="58" rx="10" fill="white" stroke="#A33232" stroke-width="2" stroke-dasharray="none"/>
+<text x="245" y="160" fill="#A33232" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="start">Red</text>
+<text x="371" y="160" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="end">3/5</text>
+<line x1="129" y1="238" x2="230" y2="325" stroke="#445E70" stroke-width="3"/>
+<line x1="388" y1="325" x2="511" y2="284" stroke="#445E70" stroke-width="3"/>
+<line x1="669" y1="284" x2="721" y2="284" stroke="#445E70" stroke-width="3"/>
+<rect x="511" y="255" width="158" height="58" rx="10" fill="white" stroke="#A33232" stroke-width="2" stroke-dasharray="none"/>
+<text x="526" y="293" fill="#A33232" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="start">Red</text>
+<text x="652" y="293" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="end">3/4</text>
+<rect x="721" y="255" width="214" height="58" rx="10" fill="#E3F3F0"/>
+<text x="766" y="293" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">BR</text>
+<line x1="809" y1="267" x2="809" y2="301" stroke="#AED1D0" stroke-width="2"/>
+<text x="873" y="293" fill="#006C68" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">6/20</text>
+<line x1="388" y1="325" x2="511" y2="366" stroke="#445E70" stroke-width="3"/>
+<line x1="669" y1="366" x2="721" y2="366" stroke="#445E70" stroke-width="3"/>
+<rect x="511" y="337" width="158" height="58" rx="10" fill="white" stroke="#155A8C" stroke-width="2" stroke-dasharray="none"/>
+<text x="526" y="375" fill="#155A8C" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="start">Blue</text>
+<text x="652" y="375" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="end">1/4</text>
+<rect x="721" y="337" width="214" height="58" rx="10" fill="#E3F3F0"/>
+<text x="766" y="375" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">BB</text>
+<line x1="809" y1="349" x2="809" y2="383" stroke="#AED1D0" stroke-width="2"/>
+<text x="873" y="375" fill="#006C68" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">2/20</text>
+<rect x="230" y="296" width="158" height="58" rx="10" fill="white" stroke="#155A8C" stroke-width="2" stroke-dasharray="none"/>
+<text x="245" y="334" fill="#155A8C" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="start">Blue</text>
+<text x="371" y="334" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="end">2/5</text>
+<rect x="24" y="207" width="119" height="62" rx="10" fill="#132F46"/>
+<text x="84" y="246" fill="white" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">Start</text>
+</svg>
