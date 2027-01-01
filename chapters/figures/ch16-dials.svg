@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" role="img" aria-labelledby="title desc">
+<title id="title">How a light updates the likely dial setting</title>
+<desc id="desc">Among 400 selections expect 360 low and 40 high settings. Of the 120 expected lights, 90 come from the low setting and 30 from the high setting.</desc>
+<rect width="960" height="306" fill="white"/>
+<rect x="0.00" y="0.00" width="960.00" height="306.00" rx="10" fill="#F4F9F9"/>
+<path d="M400 43 C400 66.5 250 66.5 250 90" fill="none" stroke="#445E70" stroke-width="3"/>
+<path d="M190 118 C190 147.5 135 147.5 135 177" fill="none" stroke="#8CA6AE" stroke-width="3"/>
+<path d="M310 118 C310 147.5 365 147.5 365 177" fill="none" stroke="#006C68" stroke-width="3"/>
+<path d="M365 203 C365 229.0 400 229.0 400 255" fill="none" stroke="#006C68" stroke-width="3"/>
+<rect x="92.50" y="85.00" width="315.00" height="46.00" rx="8" fill="#DDEBFA"/>
+<text x="250.00" y="116.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">360 low   ·   p = 0.25</text>
+<rect x="33.00" y="167.00" width="204.00" height="46.00" rx="8" fill="#E2E9EB"/>
+<text x="135.00" y="198.00" fill="#445E70" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">270 dark</text>
+<rect x="263.00" y="167.00" width="204.00" height="46.00" rx="8" fill="#006C68"/>
+<text x="365.00" y="198.00" fill="#FFFFFF" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">90 lit</text>
+<path d="M560 43 C560 66.5 710 66.5 710 90" fill="none" stroke="#445E70" stroke-width="3"/>
+<path d="M770 118 C770 147.5 825 147.5 825 177" fill="none" stroke="#8CA6AE" stroke-width="3"/>
+<path d="M650 118 C650 147.5 595 147.5 595 177" fill="none" stroke="#006C68" stroke-width="3"/>
+<path d="M595 203 C595 229.0 560 229.0 560 255" fill="none" stroke="#006C68" stroke-width="3"/>
+<rect x="552.50" y="85.00" width="315.00" height="46.00" rx="8" fill="#DDEBFA"/>
+<text x="710.00" y="116.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">40 high   ·   p = 0.75</text>
+<rect x="723.00" y="167.00" width="204.00" height="46.00" rx="8" fill="#E2E9EB"/>
+<text x="825.00" y="198.00" fill="#445E70" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">10 dark</text>
+<rect x="493.00" y="167.00" width="204.00" height="46.00" rx="8" fill="#006C68"/>
+<text x="595.00" y="198.00" fill="#FFFFFF" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">30 lit</text>
+<rect x="352.00" y="8.00" width="256.00" height="46.00" rx="8" fill="#132F46"/>
+<text x="480.00" y="39.00" fill="#FFFFFF" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">400 selections</text>
+<rect x="286.00" y="249.00" width="388.00" height="46.00" rx="8" fill="#FCEBDD"/>
+<text x="480.00" y="280.00" fill="#AD490E" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">120 lights   ·   90 low + 30 high</text>
+</svg>
