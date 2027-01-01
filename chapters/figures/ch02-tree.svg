@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410"><title>Rank two of A, B and C without repeats. The six paths end at AB, AC, BA, BC, CA and CB.</title><rect width="960" height="410" fill="white"/>
+<rect x="0" y="0" width="960" height="410" rx="10" fill="#F4F9F9"/>
+<text x="321" y="38" fill="#006C68" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">First choice</text>
+<text x="593" y="38" fill="#AD490E" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">Second choice</text>
+<text x="843" y="38" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">Ranking</text>
+<line x1="27" y1="53" x2="933" y2="53" stroke="#AED1D0" stroke-width="2"/>
+<line x1="124" y1="231" x2="321" y2="115" stroke="#445E70" stroke-width="3"/>
+<line x1="321" y1="115" x2="593" y2="89" stroke="#445E70" stroke-width="3"/>
+<line x1="593" y1="89" x2="777" y2="89" stroke="#445E70" stroke-width="3"/>
+<circle cx="593" cy="89" r="21" fill="#AD490E"/>
+<text x="593" y="98" fill="white" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">B</text>
+<rect x="777" y="68" width="132" height="42" rx="10" fill="#E3F3F0"/>
+<text x="843" y="98" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">AB</text>
+<line x1="321" y1="115" x2="593" y2="141" stroke="#445E70" stroke-width="3"/>
+<line x1="593" y1="141" x2="777" y2="141" stroke="#445E70" stroke-width="3"/>
+<circle cx="593" cy="141" r="21" fill="#AD490E"/>
+<text x="593" y="150" fill="white" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">C</text>
+<rect x="777" y="120" width="132" height="42" rx="10" fill="#E3F3F0"/>
+<text x="843" y="150" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">AC</text>
+<circle cx="321" cy="115" r="25" fill="#006C68"/>
+<text x="321" y="124" fill="white" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="middle">A</text>
+<line x1="124" y1="231" x2="321" y2="231" stroke="#445E70" stroke-width="3"/>
+<line x1="321" y1="231" x2="593" y2="205" stroke="#445E70" stroke-width="3"/>
+<line x1="593" y1="205" x2="777" y2="205" stroke="#445E70" stroke-width="3"/>
+<circle cx="593" cy="205" r="21" fill="#AD490E"/>
+<text x="593" y="214" fill="white" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">A</text>
+<rect x="777" y="184" width="132" height="42" rx="10" fill="#E3F3F0"/>
+<text x="843" y="214" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">BA</text>
+<line x1="321" y1="231" x2="593" y2="257" stroke="#445E70" stroke-width="3"/>
+<line x1="593" y1="257" x2="777" y2="257" stroke="#445E70" stroke-width="3"/>
+<circle cx="593" cy="257" r="21" fill="#AD490E"/>
+<text x="593" y="266" fill="white" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">C</text>
+<rect x="777" y="236" width="132" height="42" rx="10" fill="#E3F3F0"/>
+<text x="843" y="266" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">BC</text>
+<circle cx="321" cy="231" r="25" fill="#006C68"/>
+<text x="321" y="240" fill="white" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="middle">B</text>
+<line x1="124" y1="231" x2="321" y2="347" stroke="#445E70" stroke-width="3"/>
+<line x1="321" y1="347" x2="593" y2="321" stroke="#445E70" stroke-width="3"/>
+<line x1="593" y1="321" x2="777" y2="321" stroke="#445E70" stroke-width="3"/>
+<circle cx="593" cy="321" r="21" fill="#AD490E"/>
+<text x="593" y="330" fill="white" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">A</text>
+<rect x="777" y="300" width="132" height="42" rx="10" fill="#E3F3F0"/>
+<text x="843" y="330" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">CA</text>
+<line x1="321" y1="347" x2="593" y2="373" stroke="#445E70" stroke-width="3"/>
+<line x1="593" y1="373" x2="777" y2="373" stroke="#445E70" stroke-width="3"/>
+<circle cx="593" cy="373" r="21" fill="#AD490E"/>
+<text x="593" y="382" fill="white" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">B</text>
+<rect x="777" y="352" width="132" height="42" rx="10" fill="#E3F3F0"/>
+<text x="843" y="382" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">CB</text>
+<circle cx="321" cy="347" r="25" fill="#006C68"/>
+<text x="321" y="356" fill="white" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="middle">C</text>
+<rect x="27" y="206" width="112" height="50" rx="10" fill="#132F46"/>
+<text x="83" y="239" fill="white" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="middle">Start</text>
+</svg>

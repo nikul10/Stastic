@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278"><title>Move the third observation from 9 to 24. The median stays at 4 and the mean moves from 5 to 10.</title><rect width="960" height="278" fill="white"/>
+<rect x="0" y="0" width="960" height="278" rx="10" fill="#F4F9F9"/>
+<text x="27" y="38" fill="#006C68" font-family="Liberation Sans" font-size="20" font-weight="bold" text-anchor="start">ONE OBSERVATION MOVES</text>
+<circle cx="514" cy="30" r="10" fill="#006C68"/>
+<text x="533" y="38" fill="#445E70" font-family="Liberation Sans" font-size="21" font-weight="normal" text-anchor="start">Observation</text>
+<line x1="692" y1="18" x2="692" y2="42" stroke="#AD490E" stroke-width="5" stroke-dasharray="none"/>
+<text x="709" y="38" fill="#445E70" font-family="Liberation Sans" font-size="21" font-weight="normal" text-anchor="start">Mean</text>
+<text x="28" y="119" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="bold" text-anchor="start">Before</text>
+<line x1="139.0" y1="112" x2="926.5" y2="112" stroke="#AED1D0" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="202.0" cy="112" r="11" fill="#006C68"/>
+<text x="202.0" y="149" fill="#006C68" font-family="Liberation Sans" font-size="21" font-weight="normal" text-anchor="middle">2</text>
+<circle cx="265.0" cy="112" r="11" fill="#006C68"/>
+<text x="265.0" y="149" fill="#006C68" font-family="Liberation Sans" font-size="21" font-weight="normal" text-anchor="middle">4</text>
+<circle cx="422.5" cy="112" r="11" fill="#006C68"/>
+<text x="422.5" y="149" fill="#006C68" font-family="Liberation Sans" font-size="21" font-weight="normal" text-anchor="middle">9</text>
+<line x1="296.5" y1="93" x2="296.5" y2="131" stroke="#AD490E" stroke-width="5" stroke-dasharray="none"/>
+<text x="296.5" y="84" fill="#AD490E" font-family="Liberation Sans" font-size="21" font-weight="bold" text-anchor="middle">Mean = 5</text>
+<text x="28" y="215" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="bold" text-anchor="start">After</text>
+<line x1="139.0" y1="208" x2="926.5" y2="208" stroke="#AED1D0" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="202.0" cy="208" r="11" fill="#006C68"/>
+<text x="202.0" y="245" fill="#006C68" font-family="Liberation Sans" font-size="21" font-weight="normal" text-anchor="middle">2</text>
+<circle cx="265.0" cy="208" r="11" fill="#006C68"/>
+<text x="265.0" y="245" fill="#006C68" font-family="Liberation Sans" font-size="21" font-weight="normal" text-anchor="middle">4</text>
+<circle cx="895.0" cy="208" r="11" fill="#006C68"/>
+<text x="895.0" y="245" fill="#006C68" font-family="Liberation Sans" font-size="21" font-weight="normal" text-anchor="middle">24</text>
+<line x1="454.0" y1="189" x2="454.0" y2="227" stroke="#AD490E" stroke-width="5" stroke-dasharray="none"/>
+<text x="454.0" y="180" fill="#AD490E" font-family="Liberation Sans" font-size="21" font-weight="bold" text-anchor="middle">Mean = 10</text>
+</svg>

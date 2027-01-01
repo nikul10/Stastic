@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364"><title>Four identical dots and two bars. Adjacent bars give counts 2, 0, 2. A leading bar gives counts 0, 3, 1.</title><rect width="960" height="364" fill="white"/>
+<rect x="0" y="0" width="960" height="364" rx="10" fill="#F4F9F9"/>
+<circle cx="52" cy="34" r="11" fill="#006C68"/>
+<text x="76" y="42" fill="#132F46" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="start">One item</text>
+<line x1="251" y1="19" x2="251" y2="49" stroke="#AD490E" stroke-width="7"/>
+<text x="272" y="42" fill="#132F46" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="start">Separator</text>
+<text x="762" y="42" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">Counts</text>
+<line x1="30" y1="62" x2="930" y2="62" stroke="#AED1D0" stroke-width="2"/>
+<line x1="580" y1="75" x2="580" y2="340" stroke="#AED1D0" stroke-width="2"/>
+<text x="658" y="101" fill="#132F46" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="middle">A</text>
+<text x="762" y="101" fill="#132F46" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="middle">B</text>
+<text x="866" y="101" fill="#132F46" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="middle">C</text>
+<circle cx="110" cy="142" r="17" fill="#006C68"/>
+<circle cx="188" cy="142" r="17" fill="#006C68"/>
+<line x1="266" y1="113" x2="266" y2="171" stroke="#AD490E" stroke-width="8"/>
+<line x1="344" y1="113" x2="344" y2="171" stroke="#AD490E" stroke-width="8"/>
+<circle cx="422" cy="142" r="17" fill="#006C68"/>
+<circle cx="500" cy="142" r="17" fill="#006C68"/>
+<text x="305" y="206" fill="#445E70" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="middle">No dots between the bars</text>
+<rect x="619" y="115" width="78" height="54" rx="10" fill="#E3F3F0"/>
+<text x="658" y="152" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">2</text>
+<rect x="723" y="115" width="78" height="54" rx="10" fill="#FCEADC"/>
+<text x="762" y="152" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">0</text>
+<rect x="827" y="115" width="78" height="54" rx="10" fill="#E3F3F0"/>
+<text x="866" y="152" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">2</text>
+<text x="762" y="206" fill="#132F46" font-family="Liberation Sans" font-size="24" font-weight="normal" text-anchor="middle">(2, 0, 2)</text>
+<line x1="110" y1="242" x2="110" y2="300" stroke="#AD490E" stroke-width="8"/>
+<circle cx="188" cy="271" r="17" fill="#006C68"/>
+<circle cx="266" cy="271" r="17" fill="#006C68"/>
+<circle cx="344" cy="271" r="17" fill="#006C68"/>
+<line x1="422" y1="242" x2="422" y2="300" stroke="#AD490E" stroke-width="8"/>
+<circle cx="500" cy="271" r="17" fill="#006C68"/>
+<text x="305" y="335" fill="#445E70" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="middle">No dots before the first bar</text>
+<rect x="619" y="244" width="78" height="54" rx="10" fill="#FCEADC"/>
+<text x="658" y="281" fill="#AD490E" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">0</text>
+<rect x="723" y="244" width="78" height="54" rx="10" fill="#E3F3F0"/>
+<text x="762" y="281" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">3</text>
+<rect x="827" y="244" width="78" height="54" rx="10" fill="#E3F3F0"/>
+<text x="866" y="281" fill="#006C68" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">1</text>
+<text x="762" y="335" fill="#132F46" font-family="Liberation Sans" font-size="24" font-weight="normal" text-anchor="middle">(0, 3, 1)</text>
+<line x1="30" y1="230" x2="560" y2="230" stroke="#AED1D0" stroke-width="2"/>
+<line x1="600" y1="230" x2="930" y2="230" stroke="#AED1D0" stroke-width="2"/>
+</svg>
