@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480"><title>Possible start and finish times satisfy 0 &lt; x &lt; y &lt; 1. With x fixed at 0.25, y ranges from just above 0.25 to just below 1. With y fixed at 0.75, x ranges from just above zero to just below 0.75.</title><rect width="960" height="480" fill="white"/>
+<rect x="0" y="0" width="960" height="480" rx="10" fill="#F4F9F9"/>
+<line x1="480" y1="23" x2="480" y2="457" stroke="#AED1D0" stroke-width="2"/>
+<text x="240" y="39" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">Fix the start at x = 0.25</text>
+<rect x="121" y="73" width="278" height="278" fill="white"/>
+<path d="M121 351 v-278 h278 Z" fill="#CFEBE7" stroke="none" stroke-width="2"/>
+<line x1="121" y1="73" x2="399" y2="73" stroke="#445E70" stroke-width="2"/>
+<line x1="399" y1="73" x2="399" y2="351" stroke="#445E70" stroke-width="2"/>
+<line x1="121" y1="351" x2="399" y2="351" stroke="#132F46" stroke-width="2.5"/>
+<line x1="121" y1="351" x2="121" y2="73" stroke="#132F46" stroke-width="2.5"/>
+<line x1="121" y1="351" x2="399" y2="73" stroke="#006C68" stroke-width="2.5" stroke-dasharray="6 5"/>
+<line x1="121" y1="351" x2="121" y2="357" stroke="#445E70" stroke-width="2"/>
+<line x1="121" y1="351" x2="115" y2="351" stroke="#445E70" stroke-width="2"/>
+<text x="121" y="381" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">0</text>
+<text x="104" y="358" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">0</text>
+<line x1="190.5" y1="351" x2="190.5" y2="357" stroke="#445E70" stroke-width="2"/>
+<line x1="121" y1="281.5" x2="115" y2="281.5" stroke="#445E70" stroke-width="2"/>
+<text x="190.5" y="381" fill="#AD490E" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">0.25</text>
+<text x="104" y="288.5" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">0.25</text>
+<line x1="399" y1="351" x2="399" y2="357" stroke="#445E70" stroke-width="2"/>
+<line x1="121" y1="73" x2="115" y2="73" stroke="#445E70" stroke-width="2"/>
+<text x="399" y="381" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">1</text>
+<text x="104" y="80" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">1</text>
+<line x1="190.5" y1="281.5" x2="121" y2="281.5" stroke="#445E70" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="190.5" y1="281.5" x2="190.5" y2="351" stroke="#445E70" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="190.5" y1="281.5" x2="190.5" y2="73" stroke="#AD490E" stroke-width="5"/>
+<circle cx="190.5" cy="73" r="7" stroke="#AD490E" stroke-width="3.5" fill="#F4F9F9"/>
+<circle cx="190.5" cy="281.5" r="7" stroke="#AD490E" stroke-width="3.5" fill="#F4F9F9"/>
+<g transform="translate(279.0 231.0) rotate(-45)">
+<text x="0" y="0" fill="#006C68" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">y = x</text>
+</g>
+<g transform="translate(37 212.0) rotate(-90)">
+<text x="0" y="0" fill="#132F46" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="middle">Finish y</text>
+</g>
+<text x="260.0" y="415" fill="#132F46" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="middle">Start x</text>
+<text x="260.0" y="457" fill="#AD490E" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">0.25 &lt; y &lt; 1</text>
+<text x="720" y="39" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">Fix the finish at y = 0.75</text>
+<rect x="601" y="73" width="278" height="278" fill="white"/>
+<path d="M601 351 v-278 h278 Z" fill="#CFEBE7" stroke="none" stroke-width="2"/>
+<line x1="601" y1="73" x2="879" y2="73" stroke="#445E70" stroke-width="2"/>
+<line x1="879" y1="73" x2="879" y2="351" stroke="#445E70" stroke-width="2"/>
+<line x1="601" y1="351" x2="879" y2="351" stroke="#132F46" stroke-width="2.5"/>
+<line x1="601" y1="351" x2="601" y2="73" stroke="#132F46" stroke-width="2.5"/>
+<line x1="601" y1="351" x2="879" y2="73" stroke="#006C68" stroke-width="2.5" stroke-dasharray="6 5"/>
+<line x1="601" y1="351" x2="601" y2="357" stroke="#445E70" stroke-width="2"/>
+<line x1="601" y1="351" x2="595" y2="351" stroke="#445E70" stroke-width="2"/>
+<text x="601" y="381" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">0</text>
+<text x="584" y="358" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">0</text>
+<line x1="809.5" y1="351" x2="809.5" y2="357" stroke="#445E70" stroke-width="2"/>
+<line x1="601" y1="142.5" x2="595" y2="142.5" stroke="#445E70" stroke-width="2"/>
+<text x="809.5" y="381" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">0.75</text>
+<text x="584" y="149.5" fill="#AD490E" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">0.75</text>
+<line x1="879" y1="351" x2="879" y2="357" stroke="#445E70" stroke-width="2"/>
+<line x1="601" y1="73" x2="595" y2="73" stroke="#445E70" stroke-width="2"/>
+<text x="879" y="381" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">1</text>
+<text x="584" y="80" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">1</text>
+<line x1="809.5" y1="142.5" x2="809.5" y2="351" stroke="#445E70" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="809.5" y1="142.5" x2="879" y2="142.5" stroke="#445E70" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="601" y1="142.5" x2="809.5" y2="142.5" stroke="#AD490E" stroke-width="5"/>
+<circle cx="601" cy="142.5" r="7" stroke="#AD490E" stroke-width="3.5" fill="#F4F9F9"/>
+<circle cx="809.5" cy="142.5" r="7" stroke="#AD490E" stroke-width="3.5" fill="#F4F9F9"/>
+<g transform="translate(759.0 231.0) rotate(-45)">
+<text x="0" y="0" fill="#006C68" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">y = x</text>
+</g>
+<g transform="translate(517 212.0) rotate(-90)">
+<text x="0" y="0" fill="#132F46" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="middle">Finish y</text>
+</g>
+<text x="740.0" y="415" fill="#132F46" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="middle">Start x</text>
+<text x="740.0" y="457" fill="#AD490E" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">0 &lt; x &lt; 0.75</text>
+</svg>

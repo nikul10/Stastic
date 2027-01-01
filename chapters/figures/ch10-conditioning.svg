@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="383" viewBox="0 0 960 383"><title>Among the 40 handwritten forms, 16 went to review and the other 24 did not. Among the 25 forms sent to review, 16 were handwritten and nine were printed.</title><rect width="960" height="383" fill="white"/>
+<rect x="0" y="0" width="960" height="383" rx="10" fill="#F4F9F9"/>
+<text x="32" y="51" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="start">Among</text>
+<text x="132" y="51" fill="#006C68" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="start">40</text>
+<text x="175" y="51" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="start">handwritten forms</text>
+<text x="928" y="51" fill="#AD490E" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="end">16 / 40 = 40%</text>
+<rect x="32" y="74" width="358.4" height="84" fill="#AD490E"/>
+<rect x="390.4" y="74" width="537.6" height="84" fill="#CEE8E5"/>
+<text x="211.2" y="125" fill="white" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="middle">16 sent for review</text>
+<text x="659.2" y="125" fill="#132F46" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="middle">24 other actions</text>
+<text x="32" y="228" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="start">Among</text>
+<text x="132" y="228" fill="#006C68" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="start">25</text>
+<text x="175" y="228" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="start">forms sent for review</text>
+<text x="928" y="228" fill="#AD490E" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="end">16 / 25 = 64%</text>
+<rect x="32" y="251" width="573.44" height="84" fill="#AD490E"/>
+<rect x="605.44" y="251" width="322.55999999999995" height="84" fill="#CEE8E5"/>
+<text x="318.72" y="302" fill="white" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="middle">16 handwritten</text>
+<text x="766.72" y="302" fill="#132F46" font-family="Liberation Sans" font-size="27" font-weight="bold" text-anchor="middle">9 printed</text>
+<line x1="32" y1="192" x2="928" y2="192" stroke="#AED1D0" stroke-width="2"/>
+</svg>
