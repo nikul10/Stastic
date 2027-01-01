@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="428" viewBox="0 0 960 428"><title>For a time T in seconds with density 2t from 0 to 1, the area from 0.5 to 0.8 is 0.39. Over that interval the cumulative probability rises from 0.25 to 0.64.</title><rect width="960" height="428" fill="white"/>
+<rect x="0" y="0" width="960" height="428" rx="10" fill="#F4F9F9"/>
+<text x="240" y="37" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">PDF   ·   f(t) = 2t</text>
+<text x="720" y="37" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">CDF   ·   F(t) = t²</text>
+<line x1="480" y1="22" x2="480" y2="405" stroke="#AED1D0" stroke-width="2"/>
+<line x1="70" y1="278" x2="76" y2="278" stroke="#445E70" stroke-width="2"/>
+<text x="63" y="285" fill="#445E70" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">0</text>
+<line x1="70" y1="175.5" x2="76" y2="175.5" stroke="#445E70" stroke-width="2"/>
+<text x="63" y="182.5" fill="#445E70" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">1</text>
+<line x1="70" y1="114.0" x2="76" y2="114.0" stroke="#445E70" stroke-width="2"/>
+<text x="63" y="121.0" fill="#445E70" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">1.6</text>
+<line x1="70" y1="73" x2="76" y2="73" stroke="#445E70" stroke-width="2"/>
+<text x="63" y="80" fill="#445E70" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">2</text>
+<line x1="76" y1="67" x2="76" y2="278" stroke="#445E70" stroke-width="2"/>
+<line x1="76" y1="278" x2="436" y2="278" stroke="#445E70" stroke-width="2"/>
+<line x1="76" y1="278" x2="76" y2="284" stroke="#445E70" stroke-width="2"/>
+<text x="76" y="309" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">0</text>
+<line x1="253.0" y1="278" x2="253.0" y2="284" stroke="#445E70" stroke-width="2"/>
+<text x="253.0" y="309" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">0.5</text>
+<line x1="359.2" y1="278" x2="359.2" y2="284" stroke="#445E70" stroke-width="2"/>
+<text x="359.2" y="309" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">0.8</text>
+<line x1="430" y1="278" x2="430" y2="284" stroke="#445E70" stroke-width="2"/>
+<text x="430" y="309" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">1</text>
+<text x="253.0" y="346" fill="#132F46" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="middle">Time t (seconds)</text>
+<line x1="550" y1="278" x2="556" y2="278" stroke="#445E70" stroke-width="2"/>
+<text x="543" y="285" fill="#445E70" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">0</text>
+<line x1="550" y1="226.75" x2="556" y2="226.75" stroke="#445E70" stroke-width="2"/>
+<text x="543" y="233.75" fill="#445E70" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">0.25</text>
+<line x1="550" y1="146.8" x2="556" y2="146.8" stroke="#445E70" stroke-width="2"/>
+<text x="543" y="153.8" fill="#445E70" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">0.64</text>
+<line x1="550" y1="73" x2="556" y2="73" stroke="#445E70" stroke-width="2"/>
+<text x="543" y="80" fill="#445E70" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="end">1</text>
+<line x1="556" y1="67" x2="556" y2="278" stroke="#445E70" stroke-width="2"/>
+<line x1="556" y1="278" x2="916" y2="278" stroke="#445E70" stroke-width="2"/>
+<line x1="556" y1="278" x2="556" y2="284" stroke="#445E70" stroke-width="2"/>
+<text x="556" y="309" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">0</text>
+<line x1="733.0" y1="278" x2="733.0" y2="284" stroke="#445E70" stroke-width="2"/>
+<text x="733.0" y="309" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">0.5</text>
+<line x1="839.2" y1="278" x2="839.2" y2="284" stroke="#445E70" stroke-width="2"/>
+<text x="839.2" y="309" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">0.8</text>
+<line x1="910" y1="278" x2="910" y2="284" stroke="#445E70" stroke-width="2"/>
+<text x="910" y="309" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">1</text>
+<text x="733.0" y="346" fill="#132F46" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="middle">Time t (seconds)</text>
+<path d="M253.0 278 L253.0 175.5 L359.2 114.0 L359.2 278 Z" fill="#F8D4BD" stroke="#AD490E" stroke-width="2.5"/>
+<line x1="76" y1="175.5" x2="253.0" y2="175.5" stroke="#AED1D0" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="76" y1="114.0" x2="359.2" y2="114.0" stroke="#AED1D0" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="76" y1="278" x2="430" y2="73" stroke="#006C68" stroke-width="5"/>
+<line x1="253.0" y1="175.5" x2="359.2" y2="114.0" stroke="#AD490E" stroke-width="5"/>
+<text x="240" y="402" fill="#AD490E" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">P(0.5 &lt; T ≤ 0.8) = 0.39</text>
+<line x1="556" y1="226.75" x2="733.0" y2="226.75" stroke="#445E70" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="733.0" y1="226.75" x2="733.0" y2="278" stroke="#445E70" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="556" y1="146.8" x2="839.2" y2="146.8" stroke="#445E70" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="839.2" y1="146.8" x2="839.2" y2="278" stroke="#445E70" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M556 278 Q733.0 278 910 73" fill="none" stroke="#006C68" stroke-width="5"/>
+<path d="M733.0 226.75 Q786.1 196.0 839.2 146.8" fill="none" stroke="#AD490E" stroke-width="5"/>
+<circle cx="733.0" cy="226.75" r="7" fill="#AD490E"/>
+<circle cx="839.2" cy="146.8" r="7" fill="#AD490E"/>
+<line x1="611" y1="146.8" x2="611" y2="226.75" stroke="#AD490E" stroke-width="3"/>
+<path d="M611 146.8 l-7 13 h14 Z" fill="#AD490E" stroke="none" stroke-width="2"/>
+<path d="M611 226.75 l-7 -13 h14 Z" fill="#AD490E" stroke="none" stroke-width="2"/>
+<text x="669" y="194.775" fill="#AD490E" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="middle">0.39</text>
+<text x="720" y="402" fill="#AD490E" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="middle">0.64 − 0.25 = 0.39</text>
+</svg>
