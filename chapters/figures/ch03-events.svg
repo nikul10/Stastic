@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="418" viewBox="0 0 960 418"><title>The shaded part in each rectangle shows the event named beside it. Left to right, top to bottom, the events are at least one, both, exactly one and neither.</title><rect width="960" height="418" fill="white"/>
+<rect x="0" y="0" width="960" height="418" rx="10" fill="#F4F9F9"/>
+<rect x="22" y="27" width="246" height="168" rx="4" fill="white" stroke="#132F46" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="109" cy="111" r="65" fill="#006C68"/>
+<circle cx="181" cy="111" r="65" fill="#006C68"/>
+<circle cx="109" cy="111" r="65" stroke="#132F46" stroke-width="2.5" fill="none"/>
+<text x="82.0" y="121" fill="white" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<circle cx="181" cy="111" r="65" stroke="#132F46" stroke-width="2.5" fill="none"/>
+<text x="208.0" y="121" fill="white" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">B</text>
+<text x="291" y="120" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="start">At least one</text>
+<rect x="494" y="27" width="246" height="168" rx="4" fill="white" stroke="#132F46" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="581" cy="111" r="65" fill="white"/>
+<circle cx="653" cy="111" r="65" fill="white"/>
+<path d="M617 56.879763489060764 A65 65 0 0 1 617 165.12023651093924 A65 65 0 0 1 617 56.879763489060764 Z" fill="#006C68"/>
+<circle cx="581" cy="111" r="65" stroke="#132F46" stroke-width="2.5" fill="none"/>
+<text x="554.0" y="121" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<circle cx="653" cy="111" r="65" stroke="#132F46" stroke-width="2.5" fill="none"/>
+<text x="680.0" y="121" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">B</text>
+<text x="763" y="120" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="start">Both</text>
+<rect x="22" y="223" width="246" height="168" rx="4" fill="white" stroke="#132F46" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="109" cy="307" r="65" fill="#006C68"/>
+<circle cx="181" cy="307" r="65" fill="#006C68"/>
+<path d="M145 252.87976348906076 A65 65 0 0 1 145 361.1202365109392 A65 65 0 0 1 145 252.87976348906076 Z" fill="white"/>
+<circle cx="109" cy="307" r="65" stroke="#132F46" stroke-width="2.5" fill="none"/>
+<text x="82.0" y="317" fill="white" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<circle cx="181" cy="307" r="65" stroke="#132F46" stroke-width="2.5" fill="none"/>
+<text x="208.0" y="317" fill="white" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">B</text>
+<text x="291" y="316" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="start">Exactly one</text>
+<rect x="494" y="223" width="246" height="168" rx="4" fill="#006C68" stroke="#132F46" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="581" cy="307" r="65" fill="white"/>
+<circle cx="653" cy="307" r="65" fill="white"/>
+<circle cx="581" cy="307" r="65" stroke="#132F46" stroke-width="2.5" fill="none"/>
+<text x="554.0" y="317" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">A</text>
+<circle cx="653" cy="307" r="65" stroke="#132F46" stroke-width="2.5" fill="none"/>
+<text x="680.0" y="317" fill="#132F46" font-family="Liberation Sans" font-size="29" font-weight="bold" text-anchor="middle">B</text>
+<text x="763" y="316" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="start">Neither</text>
+</svg>

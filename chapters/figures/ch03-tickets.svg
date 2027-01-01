@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340"><title>Tickets 01 to 05 are in A alone, 06 to 08 are in both events, 09 to 12 are in B alone, and 13 to 20 are in neither event.</title><rect width="960" height="340" fill="white"/>
+<rect x="0" y="0" width="960" height="340" rx="10" fill="#F4F9F9"/>
+<rect x="29" y="26" width="74" height="74" rx="10" fill="#C6E9E4" stroke="#006C68" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="66" y="73" fill="#006C68" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">01</text>
+<rect x="121" y="26" width="74" height="74" rx="10" fill="#C6E9E4" stroke="#006C68" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="158" y="73" fill="#006C68" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">02</text>
+<rect x="213" y="26" width="74" height="74" rx="10" fill="#C6E9E4" stroke="#006C68" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="250" y="73" fill="#006C68" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">03</text>
+<rect x="305" y="26" width="74" height="74" rx="10" fill="#C6E9E4" stroke="#006C68" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="342" y="73" fill="#006C68" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">04</text>
+<rect x="397" y="26" width="74" height="74" rx="10" fill="#C6E9E4" stroke="#006C68" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="434" y="73" fill="#006C68" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">05</text>
+<rect x="489" y="26" width="74" height="74" rx="10" fill="#132F46" stroke="#132F46" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="526" y="73" fill="white" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">06</text>
+<rect x="581" y="26" width="74" height="74" rx="10" fill="#132F46" stroke="#132F46" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="618" y="73" fill="white" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">07</text>
+<rect x="673" y="26" width="74" height="74" rx="10" fill="#132F46" stroke="#132F46" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="710" y="73" fill="white" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">08</text>
+<rect x="765" y="26" width="74" height="74" rx="10" fill="#FFE2C9" stroke="#AD490E" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="802" y="73" fill="#AD490E" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">09</text>
+<rect x="857" y="26" width="74" height="74" rx="10" fill="#FFE2C9" stroke="#AD490E" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="894" y="73" fill="#AD490E" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">10</text>
+<rect x="29" y="120" width="74" height="74" rx="10" fill="#FFE2C9" stroke="#AD490E" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="66" y="167" fill="#AD490E" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">11</text>
+<rect x="121" y="120" width="74" height="74" rx="10" fill="#FFE2C9" stroke="#AD490E" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="158" y="167" fill="#AD490E" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">12</text>
+<rect x="213" y="120" width="74" height="74" rx="10" fill="white" stroke="#445E70" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="250" y="167" fill="#445E70" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">13</text>
+<rect x="305" y="120" width="74" height="74" rx="10" fill="white" stroke="#445E70" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="342" y="167" fill="#445E70" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">14</text>
+<rect x="397" y="120" width="74" height="74" rx="10" fill="white" stroke="#445E70" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="434" y="167" fill="#445E70" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">15</text>
+<rect x="489" y="120" width="74" height="74" rx="10" fill="white" stroke="#445E70" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="526" y="167" fill="#445E70" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">16</text>
+<rect x="581" y="120" width="74" height="74" rx="10" fill="white" stroke="#445E70" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="618" y="167" fill="#445E70" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">17</text>
+<rect x="673" y="120" width="74" height="74" rx="10" fill="white" stroke="#445E70" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="710" y="167" fill="#445E70" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">18</text>
+<rect x="765" y="120" width="74" height="74" rx="10" fill="white" stroke="#445E70" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="802" y="167" fill="#445E70" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">19</text>
+<rect x="857" y="120" width="74" height="74" rx="10" fill="white" stroke="#445E70" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="894" y="167" fill="#445E70" font-family="Liberation Sans" font-size="30" font-weight="bold" text-anchor="middle">20</text>
+<line x1="24" y1="220" x2="936" y2="220" stroke="#AED1D0" stroke-width="2"/>
+<rect x="50" y="259" width="38" height="38" rx="7" fill="#C6E9E4" stroke="#006C68" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="105" y="271" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="start">A only</text>
+<text x="105" y="305" fill="#445E70" font-family="Liberation Sans" font-size="24" font-weight="normal" text-anchor="start">01–05</text>
+<rect x="281" y="259" width="38" height="38" rx="7" fill="#132F46" stroke="#132F46" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="336" y="271" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="start">Both</text>
+<text x="336" y="305" fill="#445E70" font-family="Liberation Sans" font-size="24" font-weight="normal" text-anchor="start">06–08</text>
+<rect x="512" y="259" width="38" height="38" rx="7" fill="#FFE2C9" stroke="#AD490E" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="567" y="271" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="start">B only</text>
+<text x="567" y="305" fill="#445E70" font-family="Liberation Sans" font-size="24" font-weight="normal" text-anchor="start">09–12</text>
+<rect x="743" y="259" width="38" height="38" rx="7" fill="white" stroke="#445E70" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="798" y="271" fill="#132F46" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="start">Neither</text>
+<text x="798" y="305" fill="#445E70" font-family="Liberation Sans" font-size="24" font-weight="normal" text-anchor="start">13–20</text>
+</svg>
