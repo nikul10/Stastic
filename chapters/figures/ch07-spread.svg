@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="433" viewBox="0 0 960 433"><title>All three costs have mean 20.5 cents. A fixed price has standard deviation 0. Equal chances at 10.5 and 30.5 cents give standard deviation 10 cents. A 90% chance of 0.5 and 10% chance of 200.5 cents give standard deviation 60 cents.</title><rect width="960" height="433" fill="white"/>
+<rect x="0" y="0" width="960" height="433" rx="10" fill="#F4F9F9"/>
+<text x="25" y="38" fill="#132F46" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="start">Cost model</text>
+<text x="287" y="38" fill="#006C68" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="middle">Mean = 20.5 cents</text>
+<text x="925" y="38" fill="#445E70" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="end">Probability shown above each cost</text>
+<line x1="25" y1="54" x2="935" y2="54" stroke="#AED1D0" stroke-width="2"/>
+<line x1="287" y1="54" x2="287" y2="365" stroke="#006C68" stroke-width="2.3" stroke-dasharray="6 5"/>
+<text x="25" y="107" fill="#006C68" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="start">Fixed</text>
+<text x="25" y="140" fill="#445E70" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="start">SD = 0</text>
+<line x1="203" y1="112" x2="907" y2="112" stroke="#445E70" stroke-width="2.5"/>
+<line x1="220" y1="106" x2="220" y2="118" stroke="#445E70" stroke-width="2"/>
+<line x1="287" y1="106" x2="287" y2="118" stroke="#445E70" stroke-width="2"/>
+<line x1="354" y1="106" x2="354" y2="118" stroke="#445E70" stroke-width="2"/>
+<line x1="421" y1="106" x2="421" y2="118" stroke="#445E70" stroke-width="2"/>
+<line x1="488" y1="106" x2="488" y2="118" stroke="#445E70" stroke-width="2"/>
+<line x1="555" y1="106" x2="555" y2="118" stroke="#445E70" stroke-width="2"/>
+<line x1="622" y1="106" x2="622" y2="118" stroke="#445E70" stroke-width="2"/>
+<line x1="689" y1="106" x2="689" y2="118" stroke="#445E70" stroke-width="2"/>
+<line x1="756" y1="106" x2="756" y2="118" stroke="#445E70" stroke-width="2"/>
+<line x1="823" y1="106" x2="823" y2="118" stroke="#445E70" stroke-width="2"/>
+<line x1="890" y1="106" x2="890" y2="118" stroke="#445E70" stroke-width="2"/>
+<rect x="276.0" y="101" width="22" height="22" rx="2" fill="#006C68" stroke="#006C68" stroke-width="1" stroke-dasharray="none"/>
+<rect x="256.0" y="67" width="62" height="26" rx="10" fill="#F4F9F9"/>
+<rect x="256.0" y="128" width="62" height="34" rx="10" fill="#F4F9F9"/>
+<text x="287.0" y="89" fill="#006C68" font-family="Liberation Sans" font-size="23" font-weight="bold" text-anchor="middle">1.00</text>
+<text x="287.0" y="152" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">20.5</text>
+<text x="25" y="218" fill="#132F46" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="start">Even split</text>
+<text x="25" y="251" fill="#445E70" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="start">SD = 10</text>
+<line x1="203" y1="223" x2="907" y2="223" stroke="#445E70" stroke-width="2.5"/>
+<line x1="220" y1="217" x2="220" y2="229" stroke="#445E70" stroke-width="2"/>
+<line x1="287" y1="217" x2="287" y2="229" stroke="#445E70" stroke-width="2"/>
+<line x1="354" y1="217" x2="354" y2="229" stroke="#445E70" stroke-width="2"/>
+<line x1="421" y1="217" x2="421" y2="229" stroke="#445E70" stroke-width="2"/>
+<line x1="488" y1="217" x2="488" y2="229" stroke="#445E70" stroke-width="2"/>
+<line x1="555" y1="217" x2="555" y2="229" stroke="#445E70" stroke-width="2"/>
+<line x1="622" y1="217" x2="622" y2="229" stroke="#445E70" stroke-width="2"/>
+<line x1="689" y1="217" x2="689" y2="229" stroke="#445E70" stroke-width="2"/>
+<line x1="756" y1="217" x2="756" y2="229" stroke="#445E70" stroke-width="2"/>
+<line x1="823" y1="217" x2="823" y2="229" stroke="#445E70" stroke-width="2"/>
+<line x1="890" y1="217" x2="890" y2="229" stroke="#445E70" stroke-width="2"/>
+<circle cx="253.5" cy="223" r="12" fill="#132F46"/>
+<text x="253.5" y="200" fill="#132F46" font-family="Liberation Sans" font-size="23" font-weight="bold" text-anchor="middle">0.50</text>
+<text x="253.5" y="263" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">10.5</text>
+<circle cx="320.5" cy="223" r="12" fill="#132F46"/>
+<text x="320.5" y="200" fill="#132F46" font-family="Liberation Sans" font-size="23" font-weight="bold" text-anchor="middle">0.50</text>
+<text x="320.5" y="263" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">30.5</text>
+<text x="25" y="329" fill="#AD490E" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="start">Rare review</text>
+<text x="25" y="362" fill="#445E70" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="start">SD = 60</text>
+<line x1="203" y1="334" x2="907" y2="334" stroke="#445E70" stroke-width="2.5"/>
+<line x1="220" y1="328" x2="220" y2="340" stroke="#445E70" stroke-width="2"/>
+<line x1="287" y1="328" x2="287" y2="340" stroke="#445E70" stroke-width="2"/>
+<line x1="354" y1="328" x2="354" y2="340" stroke="#445E70" stroke-width="2"/>
+<line x1="421" y1="328" x2="421" y2="340" stroke="#445E70" stroke-width="2"/>
+<line x1="488" y1="328" x2="488" y2="340" stroke="#445E70" stroke-width="2"/>
+<line x1="555" y1="328" x2="555" y2="340" stroke="#445E70" stroke-width="2"/>
+<line x1="622" y1="328" x2="622" y2="340" stroke="#445E70" stroke-width="2"/>
+<line x1="689" y1="328" x2="689" y2="340" stroke="#445E70" stroke-width="2"/>
+<line x1="756" y1="328" x2="756" y2="340" stroke="#445E70" stroke-width="2"/>
+<line x1="823" y1="328" x2="823" y2="340" stroke="#445E70" stroke-width="2"/>
+<line x1="890" y1="328" x2="890" y2="340" stroke="#445E70" stroke-width="2"/>
+<path d="M220.0 319 l15 15 l-15 15 l-15 -15 Z" fill="#AD490E" stroke="none" stroke-width="2"/>
+<text x="220.0" y="311" fill="#AD490E" font-family="Liberation Sans" font-size="23" font-weight="bold" text-anchor="middle">0.90</text>
+<text x="220.0" y="374" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">0.5</text>
+<path d="M890.0 319 l15 15 l-15 15 l-15 -15 Z" fill="#AD490E" stroke="none" stroke-width="2"/>
+<text x="890.0" y="311" fill="#AD490E" font-family="Liberation Sans" font-size="23" font-weight="bold" text-anchor="middle">0.10</text>
+<text x="890.0" y="374" fill="#132F46" font-family="Liberation Sans" font-size="22" font-weight="normal" text-anchor="middle">200.5</text>
+<text x="557" y="418" fill="#445E70" font-family="Liberation Sans" font-size="23" font-weight="normal" text-anchor="middle">Cost and SD in cents</text>
+</svg>

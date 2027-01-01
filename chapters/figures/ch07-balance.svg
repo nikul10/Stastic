@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376"><title>Nine equal weights at 0.5 cents balance one weight at 200.5 cents. The point of balance is 20.5 cents, 20 cents to the right of the stack and 180 cents to the left of the single weight.</title><rect width="960" height="376" fill="white"/>
+<rect x="0" y="0" width="960" height="376" rx="10" fill="#F4F9F9"/>
+<rect x="53" y="218" width="54" height="15" rx="5" fill="#006C68" stroke="#006C68" stroke-width="0" stroke-dasharray="none"/>
+<rect x="53" y="201" width="54" height="15" rx="5" fill="#006C68" stroke="#006C68" stroke-width="0" stroke-dasharray="none"/>
+<rect x="53" y="184" width="54" height="15" rx="5" fill="#006C68" stroke="#006C68" stroke-width="0" stroke-dasharray="none"/>
+<rect x="53" y="167" width="54" height="15" rx="5" fill="#006C68" stroke="#006C68" stroke-width="0" stroke-dasharray="none"/>
+<rect x="53" y="150" width="54" height="15" rx="5" fill="#006C68" stroke="#006C68" stroke-width="0" stroke-dasharray="none"/>
+<rect x="53" y="133" width="54" height="15" rx="5" fill="#006C68" stroke="#006C68" stroke-width="0" stroke-dasharray="none"/>
+<rect x="53" y="116" width="54" height="15" rx="5" fill="#006C68" stroke="#006C68" stroke-width="0" stroke-dasharray="none"/>
+<rect x="53" y="99" width="54" height="15" rx="5" fill="#006C68" stroke="#006C68" stroke-width="0" stroke-dasharray="none"/>
+<rect x="53" y="82" width="54" height="15" rx="5" fill="#006C68" stroke="#006C68" stroke-width="0" stroke-dasharray="none"/>
+<rect x="853" y="218" width="54" height="15" rx="5" fill="#AD490E" stroke="#AD490E" stroke-width="0" stroke-dasharray="none"/>
+<text x="36" y="40" fill="#006C68" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="start">9 weights</text>
+<text x="924" y="40" fill="#AD490E" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="end">1 weight</text>
+<line x1="880" y1="58" x2="880" y2="209" stroke="#AD490E" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="40" y1="240" x2="920" y2="240" stroke="#132F46" stroke-width="8"/>
+<path d="M160 242 l-24 37 h48 Z" fill="#132F46" stroke="none" stroke-width="2"/>
+<line x1="184" y1="279" x2="219" y2="279" stroke="#132F46" stroke-width="2"/>
+<text x="232" y="287" fill="#132F46" font-family="Liberation Sans" font-size="26" font-weight="bold" text-anchor="start">Balance point at 20.5 cents</text>
+<text x="80" y="284" fill="#006C68" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">0.5</text>
+<text x="880" y="284" fill="#AD490E" font-family="Liberation Sans" font-size="25" font-weight="bold" text-anchor="middle">200.5</text>
+<line x1="80" y1="235" x2="80" y2="254" stroke="#006C68" stroke-width="3"/>
+<line x1="880" y1="235" x2="880" y2="254" stroke="#AD490E" stroke-width="3"/>
+<line x1="160" y1="84" x2="160" y2="234" stroke="#132F46" stroke-width="2.5" stroke-dasharray="6 5"/>
+<line x1="80" y1="67" x2="160" y2="67" stroke="#006C68" stroke-width="3"/>
+<line x1="160" y1="67" x2="880" y2="67" stroke="#AD490E" stroke-width="3"/>
+<line x1="80" y1="58" x2="80" y2="76" stroke="#132F46" stroke-width="3"/>
+<line x1="160" y1="58" x2="160" y2="76" stroke="#132F46" stroke-width="3"/>
+<line x1="880" y1="58" x2="880" y2="76" stroke="#132F46" stroke-width="3"/>
+<line x1="119" y1="68" x2="119" y2="107" stroke="#006C68" stroke-width="2"/>
+<line x1="119" y1="107" x2="195" y2="107" stroke="#006C68" stroke-width="2"/>
+<text x="207" y="115" fill="#006C68" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="start">20 cents to the left</text>
+<text x="520" y="47" fill="#AD490E" font-family="Liberation Sans" font-size="24" font-weight="bold" text-anchor="middle">180 cents to the right</text>
+<rect x="287" y="154" width="451" height="59" rx="10" fill="#E3F3F0"/>
+<text x="513" y="193" fill="#132F46" font-family="Liberation Sans" font-size="28" font-weight="bold" text-anchor="middle">9 × 20 = 180 = 1 × 180</text>
+<text x="480" y="348" fill="#445E70" font-family="Liberation Sans" font-size="24" font-weight="normal" text-anchor="middle">Cost (cents)</text>
+</svg>
