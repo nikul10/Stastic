@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="456" viewBox="0 0 960 456" role="img" aria-labelledby="title desc">
+<title id="title">Resample with replacement</title>
+<desc id="desc">The original times are 2, 4 and 9, with mean 5. Three example resamples draw three times each from the same list, with replacement. Their means are approximately 4.33, 5.67 and 9.</desc>
+<rect width="960" height="456" fill="white"/>
+<rect x="0.00" y="0.00" width="960.00" height="456.00" rx="10" fill="#F4F9F9"/>
+<line x1="25.00" y1="68.00" x2="935.00" y2="68.00" stroke="#AED1D0" stroke-width="2"/>
+<text x="184.00" y="42.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">Original sample</text>
+<text x="562.00" y="42.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">Resample</text>
+<text x="839.00" y="42.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">Mean</text>
+<rect x="69.00" y="194.00" width="68.00" height="62.00" rx="9" fill="#305FA2"/>
+<text x="103.00" y="236.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">2</text>
+<rect x="150.00" y="194.00" width="68.00" height="62.00" rx="9" fill="#006C68"/>
+<text x="184.00" y="236.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">4</text>
+<rect x="231.00" y="194.00" width="68.00" height="62.00" rx="9" fill="#AD490E"/>
+<text x="265.00" y="236.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">9</text>
+<text x="184.00" y="308.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">Mean = 5</text>
+<text x="184.00" y="151.00" fill="#445E70" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="normal" text-anchor="middle">Observed times</text>
+<line x1="308.00" y1="225.00" x2="358.00" y2="225.00" stroke="#445E70" stroke-width="3"/>
+<line x1="358.00" y1="137.00" x2="358.00" y2="363.00" stroke="#445E70" stroke-width="3"/>
+<line x1="358.00" y1="225.00" x2="358.00" y2="250.00" stroke="#445E70" stroke-width="3"/>
+<line x1="358.00" y1="137.00" x2="411.00" y2="137.00" stroke="#445E70" stroke-width="3"/>
+<polygon fill="#445E70" points="409.000,129.000 425.000,137.000 409.000,145.000"/>
+<rect x="447.00" y="106.00" width="68.00" height="62.00" rx="9" fill="#305FA2"/>
+<text x="481.00" y="148.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">2</text>
+<rect x="528.00" y="106.00" width="68.00" height="62.00" rx="9" fill="#305FA2"/>
+<text x="562.00" y="148.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">2</text>
+<rect x="609.00" y="106.00" width="68.00" height="62.00" rx="9" fill="#AD490E"/>
+<text x="643.00" y="148.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">9</text>
+<line x1="440.00" y1="193.00" x2="932.00" y2="193.00" stroke="#BED5D5" stroke-width="1.5"/>
+<text x="839.00" y="146.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">13 / 3 ≈ 4.33</text>
+<line x1="358.00" y1="250.00" x2="411.00" y2="250.00" stroke="#445E70" stroke-width="3"/>
+<polygon fill="#445E70" points="409.000,242.000 425.000,250.000 409.000,258.000"/>
+<rect x="447.00" y="219.00" width="68.00" height="62.00" rx="9" fill="#006C68"/>
+<text x="481.00" y="261.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">4</text>
+<rect x="528.00" y="219.00" width="68.00" height="62.00" rx="9" fill="#AD490E"/>
+<text x="562.00" y="261.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">9</text>
+<rect x="609.00" y="219.00" width="68.00" height="62.00" rx="9" fill="#006C68"/>
+<text x="643.00" y="261.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">4</text>
+<line x1="440.00" y1="306.00" x2="932.00" y2="306.00" stroke="#BED5D5" stroke-width="1.5"/>
+<text x="839.00" y="259.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">17 / 3 ≈ 5.67</text>
+<line x1="358.00" y1="363.00" x2="411.00" y2="363.00" stroke="#445E70" stroke-width="3"/>
+<polygon fill="#445E70" points="409.000,355.000 425.000,363.000 409.000,371.000"/>
+<rect x="447.00" y="332.00" width="68.00" height="62.00" rx="9" fill="#AD490E"/>
+<text x="481.00" y="374.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">9</text>
+<rect x="528.00" y="332.00" width="68.00" height="62.00" rx="9" fill="#AD490E"/>
+<text x="562.00" y="374.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">9</text>
+<rect x="609.00" y="332.00" width="68.00" height="62.00" rx="9" fill="#AD490E"/>
+<text x="643.00" y="374.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">9</text>
+<text x="839.00" y="372.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">27 / 3 = 9</text>
+</svg>
