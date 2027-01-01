@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="456" viewBox="0 0 960 456" role="img" aria-labelledby="title desc">
+<title id="title">Two symmetric tails for ten independent choices</title>
+<desc id="desc">Under equal preference probabilities, the number K preferring B has a binomial distribution. The chance of eight or more is 56/1024. The other tail, two or fewer, adds another 56/1024.</desc>
+<rect width="960" height="456" fill="white"/>
+<rect x="0.00" y="0.00" width="960.00" height="456.00" rx="10" fill="#F4F9F9"/>
+<line x1="25.00" y1="68.00" x2="935.00" y2="68.00" stroke="#AED1D0" stroke-width="2"/>
+<text x="480.00" y="42.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">Counts out of 1,024 equally likely sequences</text>
+<line x1="155.91" y1="86.00" x2="155.91" y2="367.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="155.91" y1="367.00" x2="155.91" y2="375.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="155.91" y="401.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">0</text>
+<line x1="229.73" y1="86.00" x2="229.73" y2="367.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="229.73" y1="367.00" x2="229.73" y2="375.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="229.73" y="401.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">1</text>
+<line x1="303.55" y1="86.00" x2="303.55" y2="367.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="303.55" y1="367.00" x2="303.55" y2="375.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="303.55" y="401.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">2</text>
+<line x1="377.36" y1="86.00" x2="377.36" y2="367.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="377.36" y1="367.00" x2="377.36" y2="375.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="377.36" y="401.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">3</text>
+<line x1="451.18" y1="86.00" x2="451.18" y2="367.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="451.18" y1="367.00" x2="451.18" y2="375.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="451.18" y="401.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">4</text>
+<line x1="525.00" y1="86.00" x2="525.00" y2="367.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="525.00" y1="367.00" x2="525.00" y2="375.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="525.00" y="401.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">5</text>
+<line x1="598.82" y1="86.00" x2="598.82" y2="367.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="598.82" y1="367.00" x2="598.82" y2="375.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="598.82" y="401.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">6</text>
+<line x1="672.64" y1="86.00" x2="672.64" y2="367.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="672.64" y1="367.00" x2="672.64" y2="375.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="672.64" y="401.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">7</text>
+<line x1="746.45" y1="86.00" x2="746.45" y2="367.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="746.45" y1="367.00" x2="746.45" y2="375.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="746.45" y="401.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">8</text>
+<line x1="820.27" y1="86.00" x2="820.27" y2="367.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="820.27" y1="367.00" x2="820.27" y2="375.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="820.27" y="401.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">9</text>
+<line x1="894.09" y1="86.00" x2="894.09" y2="367.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="894.09" y1="367.00" x2="894.09" y2="375.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="894.09" y="401.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">10</text>
+<line x1="119.00" y1="367.00" x2="931.00" y2="367.00" stroke="#BED5D5" stroke-width="1.45"/>
+<line x1="112.00" y1="367.00" x2="119.00" y2="367.00" stroke="#445E70" stroke-width="2"/>
+<text x="105.00" y="374.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="end">0%</text>
+<line x1="119.00" y1="317.87" x2="931.00" y2="317.87" stroke="#BED5D5" stroke-width="1.45"/>
+<line x1="112.00" y1="317.87" x2="119.00" y2="317.87" stroke="#445E70" stroke-width="2"/>
+<text x="105.00" y="324.87" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="end">5%</text>
+<line x1="119.00" y1="268.75" x2="931.00" y2="268.75" stroke="#BED5D5" stroke-width="1.45"/>
+<line x1="112.00" y1="268.75" x2="119.00" y2="268.75" stroke="#445E70" stroke-width="2"/>
+<text x="105.00" y="275.75" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="end">10%</text>
+<line x1="119.00" y1="219.62" x2="931.00" y2="219.62" stroke="#BED5D5" stroke-width="1.45"/>
+<line x1="112.00" y1="219.62" x2="119.00" y2="219.62" stroke="#445E70" stroke-width="2"/>
+<text x="105.00" y="226.62" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="end">15%</text>
+<line x1="119.00" y1="170.50" x2="931.00" y2="170.50" stroke="#BED5D5" stroke-width="1.45"/>
+<line x1="112.00" y1="170.50" x2="119.00" y2="170.50" stroke="#445E70" stroke-width="2"/>
+<text x="105.00" y="177.50" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="end">20%</text>
+<line x1="119.00" y1="121.37" x2="931.00" y2="121.37" stroke="#BED5D5" stroke-width="1.45"/>
+<line x1="112.00" y1="121.37" x2="119.00" y2="121.37" stroke="#445E70" stroke-width="2"/>
+<text x="105.00" y="128.37" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="end">25%</text>
+<line x1="119.00" y1="86.00" x2="119.00" y2="367.00" stroke="#445E70" stroke-width="2.5"/>
+<line x1="119.00" y1="367.00" x2="931.00" y2="367.00" stroke="#445E70" stroke-width="2.5"/>
+<g transform="translate(35 226.5) rotate(-90)">
+<text x="0.00" y="0.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="normal" text-anchor="middle">Probability</text>
+</g>
+<text x="525.00" y="438.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="normal" text-anchor="middle">Number of people who prefer B, K</text>
+<rect x="130.91" y="366.04" width="50.00" height="0.96" rx="0" fill="#305FA2"/>
+<text x="155.91" y="356.04" fill="#305FA2" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">1</text>
+<rect x="204.73" y="357.41" width="50.00" height="9.59" rx="0" fill="#305FA2"/>
+<text x="229.73" y="347.41" fill="#305FA2" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">10</text>
+<rect x="278.55" y="323.82" width="50.00" height="43.18" rx="0" fill="#305FA2"/>
+<text x="303.55" y="313.82" fill="#305FA2" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">45</text>
+<rect x="352.36" y="251.86" width="50.00" height="115.14" rx="0" fill="#83A7A8"/>
+<text x="377.36" y="241.86" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">120</text>
+<rect x="426.18" y="165.51" width="50.00" height="201.49" rx="0" fill="#83A7A8"/>
+<text x="451.18" y="155.51" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">210</text>
+<rect x="500.00" y="125.21" width="50.00" height="241.79" rx="0" fill="#83A7A8"/>
+<text x="525.00" y="115.21" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">252</text>
+<rect x="573.82" y="165.51" width="50.00" height="201.49" rx="0" fill="#83A7A8"/>
+<text x="598.82" y="155.51" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">210</text>
+<rect x="647.64" y="251.86" width="50.00" height="115.14" rx="0" fill="#83A7A8"/>
+<text x="672.64" y="241.86" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">120</text>
+<rect x="721.45" y="323.82" width="50.00" height="43.18" rx="0" fill="#AD490E"/>
+<text x="746.45" y="313.82" fill="#AD490E" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">45</text>
+<rect x="795.27" y="357.41" width="50.00" height="9.59" rx="0" fill="#AD490E"/>
+<text x="820.27" y="347.41" fill="#AD490E" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">10</text>
+<rect x="869.09" y="366.04" width="50.00" height="0.96" rx="0" fill="#AD490E"/>
+<text x="894.09" y="356.04" fill="#AD490E" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">1</text>
+<rect x="127.73" y="145.00" width="204.00" height="91.00" rx="10" fill="white"/>
+<text x="229.73" y="180.00" fill="#305FA2" font-family="Liberation Sans, Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle">K ≤ 2</text>
+<text x="229.73" y="217.00" fill="#305FA2" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">56 / 1,024</text>
+<line x1="155.91" y1="269.00" x2="303.55" y2="269.00" stroke="#305FA2" stroke-width="2.5"/>
+<line x1="229.73" y1="236.00" x2="229.73" y2="269.00" stroke="#305FA2" stroke-width="2.5"/>
+<line x1="155.91" y1="269.00" x2="155.91" y2="284.00" stroke="#305FA2" stroke-width="2.5"/>
+<line x1="229.73" y1="269.00" x2="229.73" y2="284.00" stroke="#305FA2" stroke-width="2.5"/>
+<line x1="303.55" y1="269.00" x2="303.55" y2="284.00" stroke="#305FA2" stroke-width="2.5"/>
+<rect x="718.27" y="145.00" width="204.00" height="91.00" rx="10" fill="white"/>
+<text x="820.27" y="180.00" fill="#AD490E" font-family="Liberation Sans, Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle">K ≥ 8</text>
+<text x="820.27" y="217.00" fill="#AD490E" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">56 / 1,024</text>
+<line x1="746.45" y1="269.00" x2="894.09" y2="269.00" stroke="#AD490E" stroke-width="2.5"/>
+<line x1="820.27" y1="236.00" x2="820.27" y2="269.00" stroke="#AD490E" stroke-width="2.5"/>
+<line x1="746.45" y1="269.00" x2="746.45" y2="284.00" stroke="#AD490E" stroke-width="2.5"/>
+<line x1="820.27" y1="269.00" x2="820.27" y2="284.00" stroke="#AD490E" stroke-width="2.5"/>
+<line x1="894.09" y1="269.00" x2="894.09" y2="284.00" stroke="#AD490E" stroke-width="2.5"/>
+</svg>
