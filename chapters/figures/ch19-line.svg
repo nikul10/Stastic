@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="456" viewBox="0 0 960 456" role="img" aria-labelledby="title desc">
+<title id="title">Delivery time and distance</title>
+<desc id="desc">Each of the three distances has four observed delivery times. The line rises three minutes per kilometer. At two kilometers a delivery of 32 minutes exceeds the fitted value of 22 by ten minutes.</desc>
+<rect width="960" height="456" fill="white"/>
+<rect x="0.00" y="0.00" width="960.00" height="456.00" rx="10" fill="#F4F9F9"/>
+<line x1="25.00" y1="68.00" x2="935.00" y2="68.00" stroke="#AED1D0" stroke-width="2"/>
+<circle cx="47.00" cy="33.00" r="10" fill="#132F46" stroke="white" stroke-width="2"/>
+<text x="69.00" y="42.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="start">Delivery</text>
+<line x1="259.00" y1="33.00" x2="313.00" y2="33.00" stroke="#006C68" stroke-width="5"/>
+<text x="326.00" y="42.00" fill="#006C68" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="start">Fitted mean = 16 + 3d</text>
+<line x1="612.00" y1="33.00" x2="665.00" y2="33.00" stroke="#AD490E" stroke-width="5" stroke-dasharray="10 4"/>
+<text x="679.00" y="42.00" fill="#AD490E" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="start">Selected residual</text>
+<line x1="104.00" y1="86.00" x2="104.00" y2="364.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="104.00" y1="364.00" x2="104.00" y2="372.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="104.00" y="398.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">0</text>
+<line x1="206.00" y1="86.00" x2="206.00" y2="364.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="206.00" y1="364.00" x2="206.00" y2="372.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="206.00" y="398.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">1</text>
+<line x1="308.00" y1="86.00" x2="308.00" y2="364.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="308.00" y1="364.00" x2="308.00" y2="372.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="308.00" y="398.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">2</text>
+<line x1="410.00" y1="86.00" x2="410.00" y2="364.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="410.00" y1="364.00" x2="410.00" y2="372.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="410.00" y="398.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">3</text>
+<line x1="512.00" y1="86.00" x2="512.00" y2="364.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="512.00" y1="364.00" x2="512.00" y2="372.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="512.00" y="398.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">4</text>
+<line x1="614.00" y1="86.00" x2="614.00" y2="364.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="614.00" y1="364.00" x2="614.00" y2="372.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="614.00" y="398.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">5</text>
+<line x1="716.00" y1="86.00" x2="716.00" y2="364.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="716.00" y1="364.00" x2="716.00" y2="372.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="716.00" y="398.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">6</text>
+<line x1="818.00" y1="86.00" x2="818.00" y2="364.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="818.00" y1="364.00" x2="818.00" y2="372.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="818.00" y="398.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">7</text>
+<line x1="920.00" y1="86.00" x2="920.00" y2="364.00" stroke="#D1E2E2" stroke-width="1.4"/>
+<line x1="920.00" y1="364.00" x2="920.00" y2="372.00" stroke="#445E70" stroke-width="2.0"/>
+<text x="920.00" y="398.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">8</text>
+<line x1="104.00" y1="353.70" x2="920.00" y2="353.70" stroke="#BED5D5" stroke-width="1.45"/>
+<line x1="97.00" y1="353.70" x2="104.00" y2="353.70" stroke="#445E70" stroke-width="2"/>
+<text x="90.00" y="360.70" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="end">15</text>
+<line x1="104.00" y1="302.22" x2="920.00" y2="302.22" stroke="#BED5D5" stroke-width="1.45"/>
+<line x1="97.00" y1="302.22" x2="104.00" y2="302.22" stroke="#445E70" stroke-width="2"/>
+<text x="90.00" y="309.22" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="end">20</text>
+<line x1="104.00" y1="250.74" x2="920.00" y2="250.74" stroke="#BED5D5" stroke-width="1.45"/>
+<line x1="97.00" y1="250.74" x2="104.00" y2="250.74" stroke="#445E70" stroke-width="2"/>
+<text x="90.00" y="257.74" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="end">25</text>
+<line x1="104.00" y1="199.26" x2="920.00" y2="199.26" stroke="#BED5D5" stroke-width="1.45"/>
+<line x1="97.00" y1="199.26" x2="104.00" y2="199.26" stroke="#445E70" stroke-width="2"/>
+<text x="90.00" y="206.26" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="end">30</text>
+<line x1="104.00" y1="147.78" x2="920.00" y2="147.78" stroke="#BED5D5" stroke-width="1.45"/>
+<line x1="97.00" y1="147.78" x2="104.00" y2="147.78" stroke="#445E70" stroke-width="2"/>
+<text x="90.00" y="154.78" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="end">35</text>
+<line x1="104.00" y1="96.30" x2="920.00" y2="96.30" stroke="#BED5D5" stroke-width="1.45"/>
+<line x1="97.00" y1="96.30" x2="104.00" y2="96.30" stroke="#445E70" stroke-width="2"/>
+<text x="90.00" y="103.30" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="normal" text-anchor="end">40</text>
+<line x1="104.00" y1="86.00" x2="104.00" y2="364.00" stroke="#445E70" stroke-width="2.5"/>
+<line x1="104.00" y1="364.00" x2="920.00" y2="364.00" stroke="#445E70" stroke-width="2.5"/>
+<g transform="translate(35 225.0) rotate(-90)">
+<text x="0.00" y="0.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="normal" text-anchor="middle">Time (minutes)</text>
+</g>
+<text x="512.00" y="438.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="normal" text-anchor="middle">Distance d (km)</text>
+<line x1="104.00" y1="343.41" x2="920.00" y2="96.30" stroke="#006C68" stroke-width="5"/>
+<line x1="308.00" y1="178.67" x2="308.00" y2="281.63" stroke="#AD490E" stroke-width="5" stroke-dasharray="9 4"/>
+<line x1="297.00" y1="281.63" x2="319.00" y2="281.63" stroke="#AD490E" stroke-width="4"/>
+<circle cx="308.00" cy="343.41" r="8.7" fill="#132F46" stroke="white" stroke-width="1.8"/>
+<circle cx="308.00" cy="312.52" r="8.7" fill="#132F46" stroke="white" stroke-width="1.8"/>
+<circle cx="308.00" cy="291.93" r="8.7" fill="#132F46" stroke="white" stroke-width="1.8"/>
+<circle cx="308.00" cy="178.67" r="8.7" fill="#132F46" stroke="white" stroke-width="1.8"/>
+<circle cx="512.00" cy="281.63" r="8.7" fill="#132F46" stroke="white" stroke-width="1.8"/>
+<circle cx="512.00" cy="250.74" r="8.7" fill="#132F46" stroke="white" stroke-width="1.8"/>
+<circle cx="512.00" cy="188.96" r="8.7" fill="#132F46" stroke="white" stroke-width="1.8"/>
+<circle cx="512.00" cy="158.07" r="8.7" fill="#132F46" stroke="white" stroke-width="1.8"/>
+<circle cx="716.00" cy="209.56" r="8.7" fill="#132F46" stroke="white" stroke-width="1.8"/>
+<circle cx="716.00" cy="168.37" r="8.7" fill="#132F46" stroke="white" stroke-width="1.8"/>
+<circle cx="716.00" cy="147.78" r="8.7" fill="#132F46" stroke="white" stroke-width="1.8"/>
+<circle cx="716.00" cy="106.59" r="8.7" fill="#132F46" stroke="white" stroke-width="1.8"/>
+<rect x="175.00" y="210.15" width="118.00" height="40.00" rx="5" fill="white"/>
+<text x="234.00" y="238.15" fill="#AD490E" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">+10 min</text>
+<text x="268.00" y="281.63" fill="#AD490E" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">22</text>
+<text x="268.00" y="185.67" fill="#AD490E" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">32</text>
+</svg>
