@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="456" viewBox="0 0 960 456" role="img" aria-labelledby="title desc">
+<title id="title">Distance and uncertainty about lateness</title>
+<desc id="desc">Of eight trips, four are late. The two kilometer group contains one late trip out of four. The six kilometer group contains three late trips out of four. Of the original one bit, 0.811 bits remain and 0.189 bits are learned on average.</desc>
+<rect width="960" height="456" fill="white"/>
+<rect x="0.00" y="0.00" width="960.00" height="456.00" rx="10" fill="#F4F9F9"/>
+<line x1="25.00" y1="68.00" x2="935.00" y2="68.00" stroke="#AED1D0" stroke-width="2"/>
+<circle cx="76.00" cy="33.00" r="10" fill="#AD490E" stroke="white" stroke-width="2"/>
+<text x="98.00" y="42.00" fill="#AD490E" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="start">Late</text>
+<rect x="221.00" y="23.00" width="20.00" height="20.00" rx="1" fill="#006C68"/>
+<text x="255.00" y="42.00" fill="#006C68" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="start">On time</text>
+<text x="684.00" y="42.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">Four trips at each distance</text>
+<rect x="26.00" y="96.00" width="347.00" height="169.00" rx="10" fill="white"/>
+<text x="199.00" y="137.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">All deliveries</text>
+<circle cx="80.00" cy="179.00" r="11" fill="#AD490E" stroke="none" stroke-width="0"/>
+<circle cx="114.00" cy="179.00" r="11" fill="#AD490E" stroke="none" stroke-width="0"/>
+<circle cx="148.00" cy="179.00" r="11" fill="#AD490E" stroke="none" stroke-width="0"/>
+<circle cx="182.00" cy="179.00" r="11" fill="#AD490E" stroke="none" stroke-width="0"/>
+<rect x="206.00" y="169.00" width="20.00" height="20.00" rx="2" fill="#006C68"/>
+<rect x="240.00" y="169.00" width="20.00" height="20.00" rx="2" fill="#006C68"/>
+<rect x="274.00" y="169.00" width="20.00" height="20.00" rx="2" fill="#006C68"/>
+<rect x="308.00" y="169.00" width="20.00" height="20.00" rx="2" fill="#006C68"/>
+<text x="199.00" y="234.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">4/8 late</text>
+<line x1="373.00" y1="180.00" x2="425.00" y2="180.00" stroke="#445E70" stroke-width="3"/>
+<line x1="425.00" y1="125.00" x2="425.00" y2="235.00" stroke="#445E70" stroke-width="3"/>
+<line x1="425.00" y1="125.00" x2="477.00" y2="125.00" stroke="#445E70" stroke-width="2"/>
+<polygon fill="#445E70" points="482.000,125.000 469.217,119.291 469.217,130.709"/>
+<rect x="490.00" y="82.00" width="444.00" height="86.00" rx="10" fill="white"/>
+<text x="552.00" y="134.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">2 km</text>
+<circle cx="660.00" cy="125.00" r="11" fill="#AD490E" stroke="none" stroke-width="0"/>
+<rect x="684.00" y="115.00" width="20.00" height="20.00" rx="2" fill="#006C68"/>
+<rect x="718.00" y="115.00" width="20.00" height="20.00" rx="2" fill="#006C68"/>
+<rect x="752.00" y="115.00" width="20.00" height="20.00" rx="2" fill="#006C68"/>
+<text x="856.00" y="134.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">1/4 late</text>
+<line x1="425.00" y1="235.00" x2="477.00" y2="235.00" stroke="#445E70" stroke-width="2"/>
+<polygon fill="#445E70" points="482.000,235.000 469.217,229.291 469.217,240.709"/>
+<rect x="490.00" y="192.00" width="444.00" height="86.00" rx="10" fill="white"/>
+<text x="552.00" y="244.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">6 km</text>
+<circle cx="660.00" cy="235.00" r="11" fill="#AD490E" stroke="none" stroke-width="0"/>
+<circle cx="694.00" cy="235.00" r="11" fill="#AD490E" stroke="none" stroke-width="0"/>
+<circle cx="728.00" cy="235.00" r="11" fill="#AD490E" stroke="none" stroke-width="0"/>
+<rect x="752.00" y="225.00" width="20.00" height="20.00" rx="2" fill="#006C68"/>
+<text x="856.00" y="244.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">3/4 late</text>
+<line x1="25.00" y1="297.00" x2="935.00" y2="297.00" stroke="#AED1D0" stroke-width="2"/>
+<text x="480.00" y="332.00" fill="#132F46" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">Initial uncertainty = 1 bit</text>
+<rect x="38.00" y="348.00" width="717.17" height="43.00" rx="0" fill="#006C68"/>
+<rect x="755.17" y="348.00" width="166.83" height="43.00" rx="0" fill="#305FA2"/>
+<line x1="755.17" y1="348.00" x2="755.17" y2="391.00" stroke="white" stroke-width="3"/>
+<text x="396.58" y="378.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">0.811 bits</text>
+<text x="838.58" y="378.00" fill="white" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">0.189 bits</text>
+<text x="396.58" y="427.00" fill="#006C68" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle">Remaining uncertainty</text>
+<text x="838.58" y="427.00" fill="#305FA2" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">Information</text>
+</svg>
